@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">Customer Notifications</h2><div class="alert alert-success">
+    Shipment CTS1001 has been booked successfully.
+</div><div class="alert alert-warning">
+    Shipment CTS1001 is In Transit.
+</div><div class="alert alert-primary">
+    Shipment CTS1001 has been Delivered.
+</div><br><div class="text-center">
+    <a href="/reports" class="btn btn-primary">
+        View Reports
+    </a>
+</div>{% endblock %}

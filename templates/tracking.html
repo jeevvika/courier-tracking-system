@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track Shipment</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f4f4;
+        }
+
+        .box{
+            width:500px;
+            margin:80px auto;
+            background:#2196F3;
+            padding:30px;
+            border-radius:10px;
+            color:white;
+            text-align:center;
+        }
+
+        input{
+            width:80%;
+            padding:10px;
+            margin:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            background:white;
+            color:#2196F3;
+            border:none;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        .result{
+            background:white;
+            color:black;
+            margin-top:20px;
+            padding:15px;
+            border-radius:8px;
+        }
+
+        .next-btn{
+            margin-top:15px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="box">
+
+    <h2>Track Shipment</h2>
+
+    <form method="POST">
+
+        <input type="text"
+               name="tracking_id"
+               placeholder="Enter Tracking ID"
+               required>
+
+        <br>
+
+        <button type="submit">
+            Track
+        </button>
+
+    </form>
+
+    {% if shipment %}
+    <div class="result">
+
+        <p><b>Tracking ID:</b> {{ shipment.tracking_id }}</p>
+        <p><b>Sender:</b> {{ shipment.sender }}</p>
+        <p><b>Receiver:</b> {{ shipment.receiver }}</p>
+        <p><b>Status:</b> {{ shipment.status }}</p>
+
+        <br>
+
+        <a href="/notifications">
+            <button type="button" class="next-btn">
+                Continue to Notifications
+            </button>
+        </a>
+
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

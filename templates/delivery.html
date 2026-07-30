@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">Delivery Updates</h2>
+
+<div class="card shadow">
+
+<div class="card-header bg-warning">
+
+Update Shipment Status
+
+</div>
+
+<div class="card-body">
+
+<form method="POST">
+
+<div class="mb-3">
+<label>Tracking ID</label>
+<input type="text" name="tracking_id" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Current Location</label>
+<input type="text" name="location"  class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Status</label>
+
+<select name="status" class="form-select">
+
+<option>Booked</option>
+
+<option>In Transit</option>
+
+<option>Out for Delivery</option>
+
+<option>Delivered</option>
+
+</select>
+
+</div>
+
+<button class="btn btn-warning">
+Update
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}

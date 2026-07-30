@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+    <div class="col-md-8">
+
+        <div class="card shadow">
+
+            <div class="card-header bg-warning text-dark text-center">
+
+                <h3>Book Shipment</h3>
+
+            </div>
+
+            <div class="card-body">
+
+                <form method="POST">
+
+                    <div class="mb-3">
+                        <label>Sender Name</label>
+                        <input type="text" name="sender" class="form-control" placeholder="Enter Sender Name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Receiver Name</label>
+                        <input type="text" name="receiver" class="form-control" placeholder="Enter Receiver Name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Pickup Address</label>
+                        <textarea name="pickup" class="form-control"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Delivery Address</label>
+                        <textarea name="delivery" class="form-control"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Parcel Weight (kg)</label>
+                        <input type="number" name="weight" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Shipment Type</label>
+                        <select name="type" class="form-control">
+                            <option>Standard</option>
+                            <option>Express</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-warning w-100">
+                        Book Shipment
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            All Shipments
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-bordered table-striped">
+
+                <thead>
+
+                    <tr>
+                        <th>Tracking ID</th>
+                        <th>Sender</th>
+                        <th>Receiver</th>
+                        <th>Pickup</th>
+                        <th>Delivery</th>
+                        <th>Weight</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    {% for shipment in shipments %}
+
+                    <tr>
+                        <td>{{ shipment.tracking_id }}</td>
+                        <td>{{ shipment.sender }}</td>
+                        <td>{{ shipment.receiver }}</td>
+                        <td>{{ shipment.pickup }}</td>
+                        <td>{{ shipment.delivery }}</td>
+                        <td>{{ shipment.weight }}</td>
+                        <td>{{ shipment.status }}</td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

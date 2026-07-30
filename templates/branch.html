@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">Branch Management</h2>
+
+<div class="card shadow">
+
+    <div class="card-body">
+
+        
+<form method="POST">
+
+            <div class="mb-3">
+                <label>Branch Name</label>
+                <input type="text" name="branch_name" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label>City</label>
+                <input type="text" name="city" class="form-control">
+            </div>
+            {% if message %}
+<div class="alert alert-success">
+    {{ message }}
+</div>
+{% endif %}
+
+            <button class="btn btn-primary">
+                Add Branch
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

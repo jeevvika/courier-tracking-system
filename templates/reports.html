@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">Courier Reports Dashboard</h2><div class="row"><div class="col-md-3">
+    <div class="card text-center shadow">
+        <div class="card-body">
+            <h5>Total Shipments</h5>
+            <h2>{{ total }}</h2>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-3">
+    <div class="card text-center shadow">
+        <div class="card-body">
+            <h5>Booked</h5>
+            <h2>{{ booked }}</h2>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-3">
+    <div class="card text-center shadow">
+        <div class="card-body">
+            <h5>In Transit</h5>
+            <h2>{{ transit }}</h2>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-3">
+    <div class="card text-center shadow">
+        <div class="card-body">
+            <h5>Delivered</h5>
+            <h2>{{ delivered }}</h2>
+        </div>
+    </div>
+</div>
+
+</div><hr class="my-4"><div class="text-center">
+    <h4>Courier Tracking System Process Completed Successfully</h4>
+    <p>All shipment records and delivery statuses have been processed.</p><a href="/dashboard" class="btn btn-success">
+    Back to Dashboard
+</a>
+
+</div>{% endblock %}
